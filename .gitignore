@@ -1,0 +1,25 @@
+# Dependency directories (Future-proofing for React/Angular)
+node_modules/
+jspm_packages/
+web_modules/
+
+# Build outputs
+dist/
+build/
+out/
+.next/
+
+# IDE/System files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment secrets
+.env
+*.log
+
+# Debugging
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
