@@ -14,12 +14,12 @@ const agencyConfig = {
 function initApp() {
   const d = agencyConfig;
 
-  // Logo
+  // Logo Injection
   document.querySelectorAll(".logo").forEach((el) => {
     el.innerHTML = `<span class="logo-main">${d.logoMain}</span><span class="logo-sub">${d.logoSub}</span>`;
   });
 
-  // Socials
+  // Social Links Injection
   document.querySelectorAll(".social-links").forEach((container) => {
     container.innerHTML = `
       <a href="${d.socials.instagram}" target="_blank" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
@@ -28,17 +28,20 @@ function initApp() {
     `;
   });
 
-  // Tagline
+  // Hero Tagline
   const h1 = document.querySelector(".hero-title");
-  if (h1)
+  if (h1) {
     h1.innerHTML = d.tagline.replace(
       "VISUAL",
       `<span class="text-accent">VISUAL</span>`
     );
+  }
 
-  // Footer
+  // Footer Copyright
   const footerText = document.querySelector(".footer-text");
-  if (footerText) footerText.innerText = d.copyright;
+  if (footerText) {
+    footerText.innerText = d.copyright;
+  }
 }
 
 document.addEventListener("DOMContentLoaded", initApp);
